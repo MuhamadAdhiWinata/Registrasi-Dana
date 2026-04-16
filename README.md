@@ -6,82 +6,82 @@
 
 ---
 
-## 🛠️ Persiapan Sebelum Mendaftar
+## Persiapan Sebelum Mendaftar
 
-Sebelum memulai proses registrasi, pastikan Anda telah menyiapkan *checklist* berikut agar pendaftaran berjalan lancar tanpa kendala:
+Sebelum memulai proses registrasi, pastikan Anda telah menyiapkan checklist berikut agar pendaftaran berjalan lancar tanpa kendala:
 
 - [x] **Perangkat Smartphone**: Berbasis Android atau iOS.
 - [x] **Nomor Handphone**: Pribadi, **aktif**, dan dapat menerima pesan SMS/OTP dengan lancar.
-- [x] **Koneksi Internet**: Wi-Fi atau Data Seluler stabil karena proses ini membutuhkan sinkronisasi keamanan langsung ke *server*.
+- [x] **Koneksi Internet**: Wi-Fi atau Data Seluler stabil karena proses ini membutuhkan sinkronisasi keamanan langsung ke server.
 
-> 💡 **TIPS PENTING**  
-> Usahakan nomor HP yang Anda gunakan adalah nomor utama yang juga terdaftar pada *Mobile Banking* (BCA, Mandiri, dll) dan WhatsApp Anda. Hal ini akan sangat mempermudah integrasi pengisian dana (Top-up) di masa mendatang!
-
----
-
-## 🚀 Langkah-Langkah Registrasi Akun DANA (Basic)
-
-Ikuti tahapan berurutan ini untuk memulai dompet digital Anda:
-
-### 1. Unduh Aplikasi DANA 📲
-Langkah pertama tentu saja mendapatkan aplikasi resminya:
-* **Pengguna Android**: Buka [Google Play Store](https://play.google.com/store/apps/details?id=id.dana), cari `DANA - Dompet Digital Indonesia`.
-* **Pengguna iOS**: Buka [App Store](https://apps.apple.com/id/app/dana-dompet-digital-indonesia/id1437123008), cari `DANA - Dompet Digital Indonesia`.
-* Klik tombol **Install / Unduh** dan tunggu proses selesai.
-
-### 2. Masukkan Nomor Handphone 📞
-* Buka aplikasi DANA di layar HP Anda.
-* Masukkan **nomor handphone** Anda dengan benar (misal: 0812xxxxxx). Nomor HP ini kelak akan menjadi **ID DANA Utama** Anda. 
-* Tekan tombol **Lanjut** berwarna biru pada layar.
-
-### 3. Verifikasi Keamanan OTP 🔐
-* Sistem akan otomatis mengirimkan sistem pesan rahasia SMS berisi **4 digit angka OTP**.
-* Masukkan keempat digit tersebut ke layar aplikasi.
-* *(Biasanya jika Anda mengizinkan akses SMS untuk aplikasi DANA sebelumnya, aplikasi akan mendeteksi kode verifikasi secara otomatis tanpa perlu Anda ketik ulang).*
-
-> ⚠️ **PERINGATAN: SANGAT RAHASIA!**  
-> OTP adalah kunci mutlak untuk masuk ke uang Anda. **JANGAN PERNAH** membagikan kode OTP ke **SIAPAPUN**, termasuk oknum yang menelepon dan mengaku sebagai pihak/karyawan/bantuan pelanggan (*Customer Service*) DANA.
-
-### 4. Klaim Kode Promo (Opsional) 🎁
-* Punya promotor atau kode *referral* dari teman? Segera masukkan pada kolom yang tersedia untuk mendapatkan penawaran, saldo gratis, atau *voucher* khusus!
-* Bagaimana jika tidak punya? Mudah, tinggal geser atau tekan opsi **Lewati / Skip**.
-
-### 5. Atur PIN Keamanan (Security PIN) 🔑
-* Mari amankan akunmu! Buat **6-digit angka PIN** sebagai kata sandi utama akun Anda. PIN ini krusial fungsinya untuk setiap *login* ulang di perangkat baru dan konfirmasi pembayaran tagihan.
-* Masukkan kembali kombinasi 6 angka PIN yang persis sama tersebut untuk tahap konfirmasi ulang. 
-
-🎉 **SELESAI!** Akun **DANA Basic** Anda telah berhasil mengudara. Silakan telusuri fitur isi saldo, pembayaran Qris, tagihan PLN, dll. langsung di halaman Beranda Utama.
+> **Tips Penting:**  
+> Usahakan nomor HP yang Anda gunakan adalah nomor utama yang juga terdaftar pada layanan perbankan (Mobile Banking) dan WhatsApp. Hal ini akan mempermudah Anda dalam melakukan integrasi pada saat pengisian dana (Top-up) di kemudian hari.
 
 ---
 
-## 🌟 Cara Upgrade ke DANA Premium
+## Langkah-Langkah Registrasi Akun DANA (Basic)
 
-Kami sangat menyarankan agar Anda segera melakukan proses *upgrade* setelah registrasi berhasil. Hal ini ditujukan untuk membuka *full-power* dari fitur aplikasi finansial.
+Ikuti tahapan berurutan ini untuk memulai pendaftaran dompet digital Anda:
 
-### Kenapa harus DANA Premium?
-Berikut adalah perbandingan singkat antarakun Basic dengan kekuatan akun Premium:
+### 1. Unduh Aplikasi DANA
+Langkah pertama adalah mendapatkan aplikasi resminya:
+* **Pengguna Android**: Buka [Google Play Store](https://play.google.com/store/apps/details?id=id.dana), lalu cari `DANA - Dompet Digital Indonesia`.
+* **Pengguna iOS**: Buka [App Store](https://apps.apple.com/id/app/dana-dompet-digital-indonesia/id1437123008), lalu cari `DANA - Dompet Digital Indonesia`.
+* Klik **Install / Unduh** dan tunggu hingga proses instalasi rampung.
 
-| Fitur Dalam Aplikasi | DANA Basic 👤 | DANA Premium 👑 |
+### 2. Masukkan Nomor Handphone
+* Buka aplikasi DANA di perangkat Anda.
+* Masukkan **nomor handphone** Anda dengan benar (misal: 0812xxxxxx). Nomor ini secara otomatis akan dikonfigurasi oleh sistem sebagai **ID DANA Utama** Anda. 
+* Tekan tombol **Lanjut** pada layar.
+
+### 3. Verifikasi Keamanan OTP
+* Sistem akan mengirimkan pesan SMS yang berisi **4 digit angka OTP**.
+* Masukkan keempat digit angka tersebut ke layar aplikasi.
+* *(Biasanya jika Anda mengizinkan akses deteksi SMS untuk aplikasi DANA sebelumnya, sistem akan membaca kode verifikasi secara otomatis tanpa memengaruhi keamanan).*
+
+> **Peringatan Keamanan:**  
+> OTP adalah akses paling rahasia yang bersifat mutlak. **Dilarang keras** membagikan kode OTP kepada siapapun, termasuk pihak-pihak eksternal yang mengatasnamakan layanan bantuan pelanggan DANA.
+
+### 4. Klaim Kode Promo (Opsional)
+* Apabila Anda mendapatkan kode *referral* dari kolega atau pihak tertentu, silakan isi kodenya pada kolom pendaftaran promo untuk mengklaim penawaran *voucher* awal.
+* Jika tidak memiliki kode promo, Anda dapat melangkahi proses ini dengan memilih opsi **Lewati / Skip**.
+
+### 5. Atur PIN Keamanan (Security PIN)
+* Buat **6-digit angka PIN** sebagai sandi otentikasi. PIN memainkan peranan penting secara fungsional ketika Anda masuk ulang (login) dan sebagai lapisan konfirmasi terakhir sewaktu menyelesaikan transaksi pembayaran.
+* Ketikkan sekali lagi ke-6 angka sandi yang telah Anda susun untuk memastikan urutan PIN tersimpan akurat.
+
+**Selesai!** Akun **DANA Basic** Anda telah berhasil diregistrasi dan diaktifkan. Anda bisa segera menjelajahi fitur-fitur transaksi dasar yang telah disediakan.
+
+---
+
+## Cara Upgrade ke DANA Premium
+
+Kami sangat menyarankan pengguna melakukan tahapan *upgrade* identitas agar dapat memaksimalkan keseluruhan fitur finansial DANA.
+
+### Mengapa Perlu DANA Premium?
+Berikut adalah perbandingan fungsional antara tipe Basic versus tipe Premium:
+
+| Fitur Dalam Aplikasi | DANA Basic | DANA Premium |
 | :--- | :---: | :---: |
-| **Isi Saldo (*Top Up*)** | ✅ Ya | ✅ Ya |
+| **Isi Saldo (Top Up)** | ✅ Ya | ✅ Ya |
 | **Bayar Tagihan & QRIS** | ✅ Ya | ✅ Ya |
-| **Transfer ke Antar Bank** | ❌ Tidak | ✅ Ya *(Ada Gratis Biaya Admin)* |
-| **Tarik Tunai (*Cashout*)** | ❌ Tidak | ✅ Ya |
-| **Proteksi DANA Protection**| ❌ Tidak Penuh | ✅ 100% Proteksi |
+| **Transfer Antar Bank** | ❌ Tidak | ✅ Ya (Ada Gratis Biaya Admin) |
+| **Tarik Tunai (Cashout)** | ❌ Tidak | ✅ Ya |
+| **DANA Protection** | ❌ Terbatas | ✅ Proteksi Penuh |
 | **Batas Maksimal Saldo** | Rp 2.000.000 | **Rp 20.000.000** |
 
-### Langkah Validasi Premium:
-1. Pastikan Anda berada melihat layar Beranda aplikasi. Kemudian, pilih menu navigasi **Saya (Me)** di pojok antarmuka sebelah kanan bawah.
-2. Temukan area *banner* berlambang mahkota lalu tekan **Upgrade to DANA Premium** atau **Verifikasi Akun Anda**.
-3. 📸 Pastikan kamera Anda bersih dan siapkan fisik **KTP asli**. 
-4. Lakukan pengambilan foto KTP menggunakan kamera secara langsung pada bingkai (*frame*) yang dihadirkan di layar HP. 
-   *(Tips: Pastikan tulisan di KTP tidak terpotong tepi, terhindar dari pantulan cahaya mengkilap (*glare*), dan dapat dibaca dengan jelas).*
-5. 🤳 Masuk ke tahap verifikasi kecocokan wajah pemilik (*live-selfie*). Ikuti instruksi kedip/geleng jika dibutuhkan.
-6. Periksa dan lengkapi detail baris identitas khusus **NIK** dan **Nama Lengkap** sesuai yang berada pada KTP.
-7. Bila semuanya sudah benar, tekan **Submit/Kirim**. 
-8. ⌛ *Selesai! Sistem DANA akan memvalidasi keaslian dokumen Anda. Proses persetujuan akan berjalan instan atau paling lambat memakan waktu 1x24 jam di hari kerja.*
+### Prosedur Validasi DANA Premium:
+1. Masuklah ke halaman Beranda aplikasi, lalu ketuk menu profil **Saya (Me)** pada bagian pojok kanan bawah.
+2. Cari dan masuk ke menu **Verifikasi Akun Anda** atau **Upgrade to DANA Premium**.
+3. Pastikan lensa kamera Anda terbebas dari noda dan posisikan fisik **KTP asli** pada kondisi cahaya terang. 
+4. Ambil gambar KTP secara langsung mengepaskan panduan layar.  
+   *(Pastikan data tertulis yang dipotret dapat dibaca dengan sangat jelas, bingkai identitas tidak terpotong, serta hindari pantulan cahaya yang menyilaukan/glare).*
+5. Masuk ke tahapan verifikasi biometrik kecocokan wajah pemilik asli. Sesuaikan letak wajah dan ikuti instruksi tambahan dari sistem.
+6. Lakukan cek silang sekali lagi terhadap penulisan **NIK** dan **Nama Lengkap**. Ketidaksesuaian data dapat menyebabkan proses persetujuan tertolak.
+7. Bila seluruh kelengkapan datanya telah benar, silakan tekan **Kirim / Submit**. 
+8. *Sistem akan menilai keabsahan bukti data Anda. Status verifikasi akan diperbarui seketika atau berada dalam pemeriksaan selambat-lambatnya 1x24 jam kerja*.
 
 ---
 
-**Selamat menikmati mudahnya bertransaksi dalam genggaman secara digital!** 💸  
-Butuh Bantuan? Hubungi langsung *Customer Care* Resmi DANA di layanan nomor **1500445** atau kirimkan laporan Anda via email ke `help@dana.id`.
+**Selamat menikmati kemudahan ekosistem dompet digital!**  
+Untuk layanan keluhan, laporan, maupun pertanyaan spesifik, silakan menghubungi layanan *Customer Care* DANA di nomor telepon **1500445** atau sampaikan secara tertulis kepada `help@dana.id`.
